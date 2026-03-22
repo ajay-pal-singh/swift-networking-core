@@ -50,5 +50,5 @@ In short: it is designed for teams that want a simple networking foundation, not
 ## Installation
 
 ```swift
-.package(url: "https://github.com/your-username/NetworkingCore.git", from: "1.0.0")
+.package(url: "https://github.com/ajay-pal-singh/swift-networking-core.git", from: "1.0.0")
 
